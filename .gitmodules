@@ -1,0 +1,6 @@
+[submodule "Firmware/MainBoard"]
+	path = Firmware/MainBoard
+	url = git@github.com:Gwt-WoD/Oscilliscope.git
+[submodule "Hardware"]
+	path = Hardware
+	url = git@github.com:Michael2MacDonald/JD-Oscilloscope-Hardware.git
